@@ -1,0 +1,1 @@
+Users can upload images, videos, and audio from the clientside. On the serverside, we verify the files are of the right format and size. Assuming the files pass these checks, they get uploaded to S3. Sample Upload: https://cis557project.s3.amazonaws.com/1606276208084Screen%20Shot%202020-11-24%20at%2010.49.11%20PM.png
