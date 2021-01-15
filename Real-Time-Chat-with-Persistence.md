@@ -1,0 +1,1 @@
+Uses socket to convey chat messages in realtime. Saves messages to MySQL database. Additionally, we retrieve past messages from the database
